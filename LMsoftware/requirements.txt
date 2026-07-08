@@ -1,0 +1,7 @@
+# Core (needed for physics + --check self-test)
+numpy>=1.24
+
+# GUI (needed to launch the visualiser)
+PySide6>=6.6
+pyqtgraph>=0.13
+PyOpenGL>=3.1
